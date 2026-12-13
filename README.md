@@ -49,27 +49,3 @@ LeadWell/
 ├── locales.js   # 獨立中英雙語語言包與行動建議內容庫
 └── app.js       # 互動模擬引擎、安全 DOM 渲染與狀態管理
 
-將檔案上傳至 GitHub 倉庫後，於 Settings \rightarrow Pages 選擇 Deploy from a branch（main / root）即可免建置直接發佈。
-理論基礎與適用邊界
-本工具為任務與團隊層級的互動管理決策輔助器，而非心理測評工具。前端診斷參考 Fiedler 權變模型（Fiedler Contingency Model） 與 Hersey-Blanchard 情境領導模型（SLT / SLII）（採用 5 題精簡版評估以兼顧互動流暢度，結果僅供方向性參考）；後端行動建議則啟發式整合 Path-Goal 路徑目標理論、變革型領導（4 I's）、Herzberg 雙因素理論、Vroom VIE 期望理論及 Kahneman System 2 慢思考原則。
-English Description
-Overview
-LeadWell is a client-side, zero-backend interactive leadership decision compass built for people managers, team leads, HR trainers, and management educators.
-Structured around a "Fast Front-End Mapping \rightarrow Practical Back-End Action Plan" workflow, LeadWell turns situational leadership frameworks into interactive SVG simulations—helping managers test how adjustments in team environment or coaching style influence team output.
-Key Features
- * Interactive SVG Simulators (Zero External Dependencies): Toggle Manager–Team Relations, Task Clarity, and Management Authority switches—or drag the R1 \rightarrow R4 readiness slider—to visualize performance shifts and style transitions in real time.
- * Plain Business Language & Objective Reflection Prompts: Uses clear, everyday management wording paired with built-in prompts to keep assessments focused on the specific task at hand.
- * Real-World Scenarios & Practical Fallbacks: Includes concrete workplace examples for every octant and readiness stage, plus actionable alternatives when team structures or constraints cannot be changed immediately.
- * Workshop & Classroom Ready: Features a one-click sample data preset, clipboard summary export, and shareable URL hash links that restore the exact language and simulator state.
- * Full Bilingual Support: Instant toggle between Traditional Chinese and English, plus direct entry via ?lang=en or ?lang=zh.
-Security & Privacy-by-Design
- * Separated Static Assets: index.html, styles.css, locales.js, and app.js are cleanly separated with no inline scripts, inline styles, inline event handlers, or innerHTML calls.
- * Strict Content Security Policy (CSP): Enforces default-src 'none' with explicit 'self' allowlists and strict URL hash parameter sanitization.
- * Local Execution & Zero Data Retention: Runs locally in the user's browser with no backend server, cookies, analytics, or personal data collection.
-Theoretical Foundations & Scope
-LeadWell is a task- and team-level decision aid rather than a psychometric personality test. Front-end diagnostics draw on Fiedler's Contingency Model (using a streamlined 5-item scale for interactive flow, intended for directional guidance only) and the Hersey-Blanchard Situational Leadership Model (SLT / SLII). Back-end action plans heuristically synthesize Path-Goal Theory, Transformational Leadership (4 I's), Herzberg's Dual-Factor Theory, Vroom's VIE Expectancy Theory, and Kahneman's System 2 reflection principles.
-授權條款 / License
-本專案採用 MIT License 授權條款。
-This project is licensed under the MIT License.
-
-
