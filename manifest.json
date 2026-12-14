@@ -1,0 +1,26 @@
+{
+  "name": "做好領導｜LeadWell",
+  "short_name": "做好領導",
+  "description": "情境領導力互動決策羅盤 — Situational Leadership Interactive Compass",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "LeadWell192icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "LeadWell512icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
