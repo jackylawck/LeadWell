@@ -23,7 +23,7 @@ window.APP_LOCALES = {
     fqTitle1: "1. 了解你的核心管理取向",
     fqSub1: "請回想一位過去共事時最需要磨合的同事，憑直覺就以下 5 項特質評分（1 至 8 分）：",
     lpcExplainTitle: "💡 評分參考與客觀作答提示",
-    lpcExplainBody: "這組問題旨在了解你在工作壓力下的優先次序：對磨合對象的評價較寬容（總分較高），代表你較重視團隊和諧與人際協作，偏向「關係導向」；評價較嚴格（總分較低），代表你優先關注工作標準與成果交付，偏向「任務導向」。作答時請回顧整體合作表現，避免只受單一近期事件影響。",
+    lpcExplainBody: "這組評分旨在了解你在工作壓力下的管理取向：對磨合對象的評價較寬容（總分較高），代表你較重視團隊和諧與人際協作，偏向「關係導向」；評價較嚴格（總分較低），代表你優先關注工作標準與成果交付，偏向「任務導向」。作答時請回顧整體合作表現，避免只受單一近期事件影響。",
     demoBtn: "⚡ 填入示範數據（任務導向 × 磨合期團隊）",
     lpcError: "請先完成全部 5 項評估（紅框為未填項目），系統才能準確為你分析。",
     fqTitle2: "2. 評估目前的團隊環境",
@@ -109,7 +109,7 @@ window.APP_LOCALES = {
       good_low_strong: "🏢 職場實景（第 III 類）：團隊高度信任的總監，帶隊探索全新數碼轉型試點（尚無固定做法），並掌握預算與決策權。",
       good_low_weak: "🏢 職場實景（第 IV 類）：跨部門專案小組或委員會召集人，人緣良好，但工作方向較開放且無正式上下級職權，極需關係協調。",
       poor_high_strong: "🏢 職場實景（第 V 類）：新上任主管接手一支運作成熟、流程清晰的團隊；你具備正式職權，但成員仍在觀望、互信尚在建立中。",
-      poor_high_weak: "🏢 職場實景（第 VI 類）：臨時受命協調其他部門跟進既定合規申報，流程清楚但對方反應較被動、你又缺乏直接賞罰權。",
+      poor_high_weak: "🏢 職場實景（第 VI 類）：臨時受命協調其他部門跟進既定合規申報，流程清楚但對方配合度較被動，且你缺乏直接賞罰權。",
       poor_low_strong: "🏢 職場實景（第 VII 類）：危機處理負責人，面對士氣低落且流程混亂的突發狀況，獲管理層賦予緊急指揮權，必須果斷下令穩住局面。",
       poor_low_weak: "🏢 職場實景（第 VIII 類）：緊急跨部門應變小組，成員彼此陌生且目標未明，協調者亦無實權，需先快速鎖定核心任務與分工才能破局。"
     },
@@ -212,7 +212,7 @@ window.APP_LOCALES = {
         subdesc: "高任務指導 × 高關係支持：成員充滿熱誠與幹勁，但實戰經驗仍在累積中，需要你一邊教路、一邊鼓舞。",
         actionTitle: "核心帶教重心：雙向溝通、解釋背後原因、保護工作熱誠",
         actionDesc: "不只講解做法，更要解釋「為何這樣做」，邀請他提問並肯定他的主動性，加速技能內化。",
-        example: "🏢 職場實景（R2 探索期）：初入行的客服或工程主任很有衝勁想表現，但未熟實戰細節容易碰壁，需要你一邊拆解技巧一邊鼓勵他。",
+        example: "🏢 職場實景（R2 探索期）：初入行的客服或工程主任很有衝勁想表現，但尚未熟悉實戰細節，執行時容易碰壁，需要你一邊拆解技巧一邊鼓勵他。",
         pbTag: "行動建議｜教練式指導與成長回饋",
         pbTitle: "如何將他的「熱誠」轉化為「穩定專業能力」？",
         pbItems: [
@@ -228,7 +228,7 @@ window.APP_LOCALES = {
         subdesc: "低任務指導 × 高關係支持：成員完全勝任工作，但可能因缺乏自信、工作重複或方向感不足而動力波動。",
         actionTitle: "核心帶教重心：減少微觀管理、共同決策、重燃內在動力",
         actionDesc: "不需再教他「如何做」，改為詢問：「你怎麼看？你建議我們如何推進？」將決策參與權交回給他。",
-        example: "🏢 職場實景（R3 蓄力期）：工作三年的資深同事技術完全過關，但最近首次獨立面對大客戶顯得猶豫，或對重複報表感到倦怠，需要你傾聽並共同拍板。",
+        example: "🏢 職場實景（R3 蓄力期）：工作三年的資深同事技術完全過關，但最近首次獨立面對大客戶顯得猶豫，或對重複報表感到倦怠，需要你多加傾聽並共同拍板。",
         pbTag: "行動建議｜共同決策與重燃內在動力",
         pbTitle: "如何喚醒資深成員的自信心與投入感？",
         pbItems: [
@@ -268,16 +268,16 @@ window.APP_LOCALES = {
     toastCopyFail: "複製失敗，請手動選取複製",
     summaryHeaderFiedler: "🧭 【做好領導 LeadWell｜團隊環境優化摘要】",
     summaryHeaderSLT: "🧭 【做好領導 LeadWell｜動態帶教策略摘要】",
-    summaryFooter: "— 由「做好領導｜LeadWell」v3.1 (CC BY-NC 4.0) 生成",
+    summaryFooter: "— 由「做好領導｜LeadWell」(MIT License) 生成",
 
-    scopeSummary: "📘 工具定位、理論背景與四大管理框架說明（點擊展開）",
+    scopeSummary: "📘 工具定位、理論背景與合規邊界說明（點擊展開）",
     scopePosLabel: "工具定位：",
-    scopePosText: "本工具為任務與團隊層級的互動管理決策輔助器，兼容經典管理學課程與現代行政人員能力框架（CMI / ICPM 術語雙軌對照），採用 CC BY-NC 4.0 授權。",
-    scopeLimitsLabel: "理論簡化、學術邊界與保安聲明：",
+    scopePosText: "本工具為任務與團隊層級的互動管理決策輔助器，兼容經典管理學課程與現代管理能力框架（CMI / ICPM 術語雙軌對照），依據 MIT License 開源授權，僅供教育與自我反思用途，不得作為正式人事決策依據。",
+    scopeLimitsLabel: "理論邊界、非 AI 聲明與安全設計：",
     scopeLimits: [
-      { strong: "Fiedler 權變模型（1960s）：", text: "原理論假設領導風格相對固定；本工具將其定位為「快速診斷透鏡」而非性格定論，現代領導力發展普遍認同風格可透過學習拓展。" },
-      { strong: "LPC 簡化版信度限制：", text: "完整原版 LPC 量表包含 16–18 題（信度約 0.7–0.8）；本網頁採用 5 題精簡版以兼顧互動流暢度，結果僅供方向性參考。" },
-      { strong: "動機與決策理論橋樑（啟發式整合）：", text: "後端處方結合 Path-Goal、變革型領導、Herzberg 雙因素理論及 Vroom VIE 期望理論概念，並融入 Kahneman System 2 認知偏誤防呆，屬於實務導向的行動處方整合。" },
+      { strong: "純規則運算（非 AI 聲明）：", text: "本工具僅執行預先編寫的固定規則與查表邏輯，不包含、不呼叫亦不依賴任何人工智能（AI）或機器學習模型。" },
+      { strong: "Fiedler 權變模型與簡化量表邊界：", text: "Fiedler 原理論（1960s）假設風格相對固定，本工具僅將其作為快速診斷透鏡而非性格定論；5 題精簡版評估旨在兼顧互動流暢度，結果僅供方向性參考。" },
+      { strong: "動機與決策理論橋樑（啟發式整合）：", text: "後端處方結合 Path-Goal、變革型領導、Herzberg 雙因素理論及 Vroom VIE 期望理論概念，並融入 Kahneman System 2 認知偏誤防呆，屬於實務導向的行動建議整合。" },
       { strong: "保安與私隱設計（Strict CSP & Zero-Data-Retention）：", text: "所有檔案分離部署並啟用嚴格內容安全政策（禁止內聯腳本與外部載入），於瀏覽器本地運算，不收集、不儲存亦不外傳任何個人資料。" }
     ],
     thFramework: "理論框架",
@@ -346,7 +346,7 @@ window.APP_LOCALES = {
     svgFiedlerAria: "Interactive team environment and expected performance curve",
     svgZoneFav: "Favorable (I–III)",
     svgZoneMod: "Moderate (IV–VI)",
-    svgZoneUnfav: "High-Challenge (VII–VIII)",
+    svgZoneUnfav: "Challenging (VII–VIII)",
     svgYAxisFiedler: "Expected Team Output",
     svgHigh: "High",
     svgLow: "Low",
@@ -377,20 +377,20 @@ window.APP_LOCALES = {
 
     fiedlerStyles: {
       taskTitle: "Core Management Orientation: Task-Oriented",
-      taskDesc: "You prioritize execution clarity, efficiency, and goal delivery. Your decisive style shines in Favorable (I–III) or urgent High-Challenge (VII–VIII) situations.",
+      taskDesc: "You prioritize execution clarity, efficiency, and goal delivery. Your decisive style shines in Favorable (I–III) or urgent Challenging (VII–VIII) situations.",
       relTitle: "Core Management Orientation: Relationship-Oriented",
       relDesc: "You prioritize trust, psychological safety, and collaborative alignment. Your bridge-building strengths drive peak results in Moderate (IV–VI) situations.",
       scoreSuffix: (score) => ` (Score: ${score}/40)`,
       noScoreSuffix: ""
     },
-    zones: { fav: "Favorable", mod: "Moderate", unfav: "High-Challenge" },
+    zones: { fav: "Favorable", mod: "Moderate", unfav: "Challenging" },
     fiedlerBanner: {
       optTitle: (num, zone) => `✨ Current Position: Octant ${num} (${zone}) — Peak Performance Zone`,
       modTitle: (num, zone) => `💡 Current Position: Octant ${num} (${zone}) — High Upside Potential`,
       optTask: "Your task focus and decisiveness align closely with this environment. Maintain clear cadence and protect execution momentum.",
       optRel: "Your interpersonal diplomacy is the exact catalyst needed in this moderate environment to align stakeholders and unlock steady output.",
       modTask: "Try toggling 'Manager–Team Relations' above from Developing to Good (or raising Clarity/Authority)—watch the marker leap into the Favorable peak (I–III).",
-      modRel: "Try toggling the switches above: in Favorable zones (I–III), loosening rigid structure encourages autonomy; in High-Challenge zones (VII–VIII), building trust or clarity shifts you straight into your Moderate peak (IV–VI).",
+      modRel: "Try toggling the switches above: in Favorable zones (I–III), loosening rigid structure encourages autonomy; in Challenging zones (VII–VIII), building trust or clarity shifts you straight into your Moderate peak (IV–VI).",
       srAnnounce: (num, zone, isOpt) => `Switched to Octant ${num}, ${zone}, ${isOpt ? "Peak Performance Zone" : "High Upside Potential"}`
     },
     octantExamples: {
@@ -558,15 +558,15 @@ window.APP_LOCALES = {
     toastCopyFail: "Copy failed—please select and copy manually",
     summaryHeaderFiedler: "🧭 [LeadWell | Team Environment Summary]",
     summaryHeaderSLT: "🧭 [LeadWell | Adaptive Coaching Summary]",
-    summaryFooter: "— Generated by LeadWell v3.1 (CC BY-NC 4.0)",
+    summaryFooter: "— Generated by LeadWell (MIT License)",
 
-    scopeSummary: "📘 Tool Scope, Theoretical Background & 4-Framework Matrix (Expand)",
+    scopeSummary: "📘 Tool Scope, Theoretical Background & Governance Boundaries (Expand)",
     scopePosLabel: "Tool Scope: ",
-    scopePosText: "A standalone interactive decision aid for task- and team-level leadership, bridging classic academic coursework with executive competency terminology (CMI / ICPM dual-track labels), licensed under CC BY-NC 4.0.",
-    scopeLimitsLabel: "Theoretical Simplifications, Boundaries & Security Design:",
+    scopePosText: "A standalone interactive decision aid for task- and team-level leadership, bridging classic academic coursework with executive competency terminology (CMI / ICPM dual-track labels). Open-sourced under the MIT License for educational and self-reflection use only—not for formal HR decision-making.",
+    scopeLimitsLabel: "Theoretical Boundaries, Non-AI Declaration & Security Design:",
     scopeLimits: [
-      { strong: "Fiedler Contingency Model (1960s): ", text: "Originally assumed fixed leadership traits. This tool frames Fiedler as a rapid diagnostic lens rather than a permanent label; modern leadership development recognizes style adaptability." },
-      { strong: "Mini LPC Reliability Limit: ", text: "The full LPC instrument contains 16–18 items (reliability ~0.7–0.8). This 5-item version optimizes interactive flow and should be treated as directional guidance only." },
+      { strong: "Deterministic Non-AI Tool: ", text: "Executes solely predefined static rules and lookup tables; does not incorporate, invoke, or rely on any Artificial Intelligence (AI) or machine learning models." },
+      { strong: "Fiedler Model & Streamlined Scale Scope: ", text: "Fiedler's original model (1960s) assumed relatively fixed styles; this tool uses it as a rapid diagnostic lens rather than a permanent label. The 5-item scale optimizes interactive flow for directional guidance only." },
       { strong: "Motivation & Cognitive Bridges (Heuristic Synthesis): ", text: "Back-end playbooks synthesize Path-Goal, Transformational Leadership, Herzberg's Dual-Factor Theory, and Vroom's VIE Expectancy Theory alongside Kahneman's System 2 bias guardrails for practical decision support." },
       { strong: "Security & Privacy-by-Design (Strict CSP & Zero-Data-Retention): ", text: "Separated static assets with strict Content Security Policy (no inline scripts/styles, no innerHTML). Runs locally in your browser with no data collection or external network calls." }
     ],
@@ -581,3 +581,5 @@ window.APP_LOCALES = {
     ]
   }
 };
+
+Object.freeze(window.APP_LOCALES);
