@@ -1,19 +1,62 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" prefix="og: https://ogp.me/ns#">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- 🔍 基礎 SEO 與 Google 網站驗證 -->
+  <title>做好領導｜LeadWell — 情境領導力互動羅盤</title>
+  <meta name="google-site-verification" content="JZ5UohX-CcP_fQV0_DI9VadkKY4ZoTTkUifL88-fIcY" />
+  <meta name="description" content="「做好領導｜LeadWell」是一個純前端、零資料留存的情境領導力互動決策羅盤，協助主管透過互動效能曲線與四象限模擬器，因應團隊環境與成員準備度制定務實的帶人與授權策略。" />
+  <meta name="keywords" content="做好領導, LeadWell, 情境領導, 領導力工具, 權變模型, Fiedler, Hersey-Blanchard, SLT, SLII, 團隊管理, 授權策略, HR培訓, 管理學工具, Situational Leadership" />
+  <meta name="author" content="羅子淇 Jacky Law" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jackylawck.github.io/LeadWell/" />
+
+  <!-- 🌐 Open Graph / Facebook / LinkedIn / WhatsApp 社交預覽卡 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jackylawck.github.io/LeadWell/" />
+  <meta property="og:title" content="做好領導｜LeadWell — 情境領導力互動羅盤" />
+  <meta property="og:description" content="2 分鐘快速定位團隊環境與成員準備度，透過互動圖表模擬績效變化，獲取務實的帶教、建立互信與授權行動建議。支援全中英雙語，瀏覽器本地運行零資料收集。" />
+  <meta property="og:image" content="https://jackylawck.github.io/LeadWell/LeadWell512icon.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="做好領導 LeadWell 情境領導力互動羅盤標誌" />
+  <meta property="og:locale" content="zh_HK" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:site_name" content="做好領導｜LeadWell" />
+
+  <!-- 🐦 Twitter / X Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="做好領導｜LeadWell — 情境領導力互動羅盤" />
+  <meta name="twitter:description" content="純前端互動管理決策羅盤：模擬團隊環境優化與動態帶教授權策略，支援繁體中文與英文，零後端零資料留存。" />
+  <meta name="twitter:image" content="https://jackylawck.github.io/LeadWell/LeadWell512icon.png" />
+  <meta name="twitter:image:alt" content="LeadWell Situational Leadership Compass Icon" />
+
+  <!-- 📱 PWA 與加入手機主畫面設定（iOS / Android） -->
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="LeadWell192icon.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="LeadWell512icon.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="LeadWell192icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="做好領導" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="application-name" content="做好領導｜LeadWell" />
+  <meta name="theme-color" content="#1e3a8a" />
+
   <!--
-    Strict CSP: no inline scripts/styles, no external network resources.
-    - img-src data: is required solely for the blank favicon (href="data:,")
+    🛡️ Strict CSP: zero inline scripts/styles, zero external network resources.
+    - manifest-src 'self' permits manifest.json for Add-to-Home-Screen PWA support
+    - img-src 'self' data: permits local app icons
     - connect-src inherits from default-src 'none' (blocks fetch/XHR/WebSocket)
     - Clipboard API is not restricted by connect-src
   -->
   <meta http-equiv="Content-Security-Policy"
-        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none';" />
-  <meta name="referrer" content="no-referrer" />
-  <link rel="icon" href="data:," />
-  <title>做好領導｜LeadWell — 情境領導力互動羅盤</title>
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
   <link rel="stylesheet" href="styles.css" />
   <script defer src="locales.js"></script>
   <script defer src="app.js"></script>
